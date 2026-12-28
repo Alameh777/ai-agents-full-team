@@ -12,7 +12,7 @@ One agent doing everything tends to forget half of it and approve its own work. 
 
 | Step | Agent | What it does | What it hands over |
 | --- | --- | --- | --- |
-| 1 | [**frontend**](agents/frontend.md) | Plans, designs and builds every screen, then clicks every button. Has a long list of banned "AI-looking" habits. | Working pages, Docker files, and a list of what the back end must provide |
+| 1 | [**frontend**](agents/frontend.md) | Plans, designs and builds every screen, then clicks every button. Has a long list of banned "AI-looking" habits. | Working pages, and a list of what the back end must provide |
 | 2 | [**backend**](agents/backend.md) | Reads the front end control by control, shows you one plan with costs, then builds the database, login, APIs and connections. | A connected project and `docs/backend-plan.md` |
 | 3 | [**qa**](agents/qa.md) | Uses the project like a customer, an attacker and a crowd. Fixes each problem and tests it again. | A "ready" or "not ready" verdict and `docs/qa-report.md` |
 
@@ -72,21 +72,21 @@ Use the backend agent to read the front end and plan the whole back end.
 Use the qa agent to check the whole project. I expect 5,000 users.
 ```
 
-Only need a landing page? Stop after step 1. The front end already runs on its own with Docker.
+Only need a landing page? Stop after step 1. The front end already runs on its own.
 
 ## What the team agrees on
 
 - **Nothing is "done" until it was used.** Each agent tests its own work and tells you what it could not check.
 - **Security is shared.** The back-end agent builds from a checklist of 15 topics. The QA agent attacks the project with the same checklist.
 - **Built to grow.** Many copies of the app can run at once, and heavy use is tested with results before and after each fix.
-- **One Docker setup.** The front-end agent creates it, the back-end agent extends it, and the QA agent rebuilds it from scratch.
+- **Docker is your choice.** The agents ask once per project. If you say yes, the front-end agent sets it up, the back-end agent extends it, and the QA agent rebuilds it from scratch. If you say no, they skip it.
 - **Arabic and English.** Real right-to-left layouts, typefaces and search, designed together from the first screen.
 - **No invented facts.** No made-up reviews, client logos, numbers or test results.
 - **You decide the risky things.** Deleting real data, spending money, going live and contacting real people always need your yes.
 
 ## Make it yours
 
-Each agent is one readable file. They are set up for business products with many users, Docker, and content in Arabic and English. Change the section at the top of each file to match your own work, stack and languages.
+Each agent is one readable file. They are set up for business products with many users, and content in Arabic and English. Change the section at the top of each file to match your own work, stack and languages.
 
 ## Good to know
 
