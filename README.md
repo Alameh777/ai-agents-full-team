@@ -60,7 +60,7 @@ Open your project's folder in Claude Code and go in order.
 Use the frontend agent to build a booking site for a dental clinic, with a dashboard for the staff.
 ```
 
-**2. Build the back end.** It stops once to show you a plan. Say yes or ask for changes.
+**2. Build the back end.** It shows you a plan first and waits for your yes. When everything is built, you try it, and then it runs the full test.
 
 ```text
 Use the backend agent to read the front end and plan the whole back end.
