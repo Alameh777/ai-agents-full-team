@@ -54,7 +54,7 @@ claude plugin install ai-agents-full-team@ai-agents-full-team
 
 Open your project's folder in Claude Code and go in order.
 
-**1. Build the front end**
+**1. Build the front end.** It shows you the finished pages first, and runs the full test when you are happy with them.
 
 ```text
 Use the frontend agent to build a booking site for a dental clinic, with a dashboard for the staff.
