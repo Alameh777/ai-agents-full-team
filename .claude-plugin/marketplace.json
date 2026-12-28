@@ -1,0 +1,14 @@
+{
+  "name": "ai-agents-full-team",
+  "description": "Three Claude Code agents that work as a team: one designs the front end, one builds the back end, one tests, attacks and fixes the whole project.",
+  "owner": {
+    "name": "Alameh"
+  },
+  "plugins": [
+    {
+      "name": "ai-agents-full-team",
+      "source": "./",
+      "description": "Three Claude Code agents that work as a team: one designs the front end, one builds the back end, one tests, attacks and fixes the whole project."
+    }
+  ]
+}

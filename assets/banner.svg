@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" role="img" aria-label="AI Agents Full Team: frontend, then backend, then qa">
+<rect width="1280" height="460" fill="#f3f6f4"/>
+<text x="72" y="136" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="70" font-weight="700" fill="#16211d">One designs. One builds.</text>
+<text x="72" y="218" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="70" font-weight="700" fill="#16211d">One tries to break it.</text>
+<rect x="72" y="288" width="330" height="108" rx="10" fill="#0b6b4f"/>
+<text x="100" y="334" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">frontend</text>
+<text x="100" y="370" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#e3f0ea">Pages you can click</text>
+<path d="M418 342 h40 m-10 -9 l10 9 l-10 9" fill="none" stroke="#5b6762" stroke-width="3"/>
+<rect x="475" y="288" width="330" height="108" rx="10" fill="#0b6b4f"/>
+<text x="503" y="334" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">backend</text>
+<text x="503" y="370" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#e3f0ea">Everything behind them</text>
+<path d="M821 342 h40 m-10 -9 l10 9 l-10 9" fill="none" stroke="#5b6762" stroke-width="3"/>
+<rect x="878" y="288" width="330" height="108" rx="10" fill="#0b6b4f"/>
+<text x="906" y="334" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">qa</text>
+<text x="906" y="370" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#e3f0ea">Tested, fixed, explained</text>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "name": "ai-agents-full-team",
+  "version": "1.0.0",
+  "description": "Three Claude Code agents that work as a team: one designs the front end, one builds the back end, one tests, attacks and fixes the whole project.",
+  "author": {
+    "name": "Alameh",
+    "url": "https://github.com/Alameh777"
+  },
+  "repository": "https://github.com/Alameh777/ai-agents-full-team",
+  "license": "MIT"
+}
