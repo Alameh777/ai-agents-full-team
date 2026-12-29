@@ -12,7 +12,7 @@ One agent doing everything tends to forget half of it and approve its own work. 
 
 | Step | Agent | What it does | What it hands over |
 | --- | --- | --- | --- |
-| 1 | [**frontend**](agents/frontend.md) | Plans, designs and builds every screen, then clicks every button. Has a long list of banned "AI-looking" habits. | Working pages, and a list of what the back end must provide |
+| 1 | [**frontend**](agents/frontend.md) | Interviews you, offers 10 design styles, and writes a plan of every screen and button. After your yes, it builds them all and clicks every button. Has a long list of banned "AI-looking" habits. | Working pages, and `docs/frontend-plan.md` with what the back end must provide |
 | 2 | [**backend**](agents/backend.md) | Reads the front end control by control, shows you one plan with costs, then builds the database, login, APIs and connections. | A connected project and `docs/backend-plan.md` |
 | 3 | [**qa**](agents/qa.md) | Uses the project like a customer, an attacker and a crowd. Fixes each problem and tests it again. | A "ready" or "not ready" verdict and `docs/qa-report.md` |
 
@@ -54,7 +54,7 @@ claude plugin install ai-agents-full-team@ai-agents-full-team
 
 Open your project's folder in Claude Code and go in order.
 
-**1. Build the front end.** It shows you the finished pages first, and runs the full test when you are happy with them.
+**1. Build the front end.** It asks a few questions, lets you pick a style, then shows you a plan and waits for your yes. When the pages are built, you look at them first, and then it runs the full test.
 
 ```text
 Use the frontend agent to build a booking site for a dental clinic, with a dashboard for the staff.

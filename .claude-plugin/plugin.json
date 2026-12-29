@@ -1,6 +1,6 @@
 {
   "name": "ai-agents-full-team",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Three Claude Code agents that work as a team: one designs the front end, one builds the back end, one tests, attacks and fixes the whole project.",
   "author": {
     "name": "Alameh",
